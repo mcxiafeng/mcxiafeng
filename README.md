@@ -1,21 +1,29 @@
-<div align="contain">
-你好！这里是 <b>MC_xiafeng_233（夏枫）</b>欢迎您打开我的主页！</h2>
+# 👏 Hi  There !
 
+你好，这里是夏枫，是一名软件开发专业的学生
 
-<h3> 我的信息 </h3>
-  <img src="https://img.shields.io/badge/QQ-2821097371-red"></a>&emsp;
-  <a href="https://space.bilibili.com/448488855/"><img src="https://img.shields.io/badge/bilibili-B%E7%AB%99-ff69b4"></a>&emsp;
-  
-<h3> 个人介绍 </h3>
+# 个人介绍:
 
 - 📚 我是一个学生
 - 📶 平常主要活跃在B站以及QQ群内
 - 🖊️ 有时候自己也会去写写Bukkit插件，偶尔接单
-- 🗡️ 擅长于MC的1.8小游戏领域
-- 🐈 喜欢Furry，同时自己也是一只小动物，希望可以扩列到更多的小动物
-  
-</div>
-   <img height="137px" src="https://github-readme-stats.vercel.app/api?username=mcxiafeng&hide_title=true&hide_border=true&show_icons=trueline_height=21&text_color=000&icon_color=000&bg_color=0,ea6161,ffc64d,fff,fff&theme=graywhite" />
-   <br></br>
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mcxiafeng&hide_title=true&hide_border=true&layout=compact&langs_count=6&text_color=000&icon_color=fff&bg_color=0,52fa5a,4dfcff,c64dff&theme=graywhite" />
+- ✨ 最近在不断的学习新东西
+
+# 技术栈:
+
+![1](https://img.shields.io/badge/学习中-Springboot-FF8000)![1](https://img.shields.io/badge/学习中-Vue3-FF8000)![1](https://img.shields.io/badge/学习中-MyBatis-FF8000)![1](https://img.shields.io/badge/熟悉-Maven-24B455)![1](https://img.shields.io/badge/熟悉-Gradle-24B455)![1](https://img.shields.io/badge/熟悉-Bukkit-24B455)![1](https://img.shields.io/badge/熟悉-OneBot-24B455)![1](https://img.shields.io/badge/熟悉-JavaFx-24B455)
+
+# 语言:
+
+![1](https://img.shields.io/badge/Java-141414?logo=julia)![1](https://img.shields.io/badge/Python-141414?logo=python)![1](https://img.shields.io/badge/YAML-141414?logo=yaml)![1](https://img.shields.io/badge/JSON-141414?logo=json)![1](https://img.shields.io/badge/SQL-141414?logo=mysql)![1](https://img.shields.io/badge/Linux-141414?logo=linux)
+
+---
+
+
+
+![github-stats-alpha.vercel.app/api?username=mcxiafeng](https://github-stats-alpha.vercel.app/api?username=mcxiafeng)![GitHub stats](https://github-readme-stats-rho-sable-26.vercel.app/api?username=mcxiafeng&show_icons=true&theme=dracula)
+
+
+
+
 

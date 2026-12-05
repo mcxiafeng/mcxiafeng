@@ -1,29 +1,29 @@
-# 👏 Hi  There !
+# 👋 Hi
 
-你好，这里是夏枫，是一名软件开发专业的学生
+你好，我是 **夏枫**，是一名热衷于开源软件与技术探索的开发者。
 
-# 个人介绍:
+喜欢把想法变成真正能够运行的软件。从一个小插件，到独立应用，再到完整的服务端与基础设施，我一直在尝试探索软件开发的更多可能性。
 
-- 📚 我是一个学生
-- 📶 平常主要活跃在B站以及QQ群内
-- 🖊️ 有时候自己也会去写写Bukkit插件，偶尔接单
-- ✨ 最近在不断的学习新东西
+- 🎓 软件开发专业学生，持续学习与实践
+- 💻 热衷于开源项目、独立开发和软件工程
+- 🧩 喜欢研究系统架构、协议设计和跨平台技术
+- 🎨 对产品设计、UI 组件和交互体验也有浓厚兴趣
+- 🤖 经常探索 AI Agent 与 AI 辅助软件开发
+- 🌐 活跃于 Bilibili、QQ 社区及开源社区
 
-# 技术栈:
+## 📊 GitHub Statistics
 
-![1](https://img.shields.io/badge/学习中-Springboot-FF8000)![1](https://img.shields.io/badge/学习中-Vue3-FF8000)![1](https://img.shields.io/badge/学习中-MyBatis-FF8000)![1](https://img.shields.io/badge/熟悉-Maven-24B455)![1](https://img.shields.io/badge/熟悉-Gradle-24B455)![1](https://img.shields.io/badge/熟悉-Bukkit-24B455)![1](https://img.shields.io/badge/熟悉-OneBot-24B455)![1](https://img.shields.io/badge/熟悉-JavaFx-24B455)
-
-# 语言:
-
-![1](https://img.shields.io/badge/Java-141414?logo=julia)![1](https://img.shields.io/badge/Python-141414?logo=python)![1](https://img.shields.io/badge/YAML-141414?logo=yaml)![1](https://img.shields.io/badge/JSON-141414?logo=json)![1](https://img.shields.io/badge/SQL-141414?logo=mysql)![1](https://img.shields.io/badge/Linux-141414?logo=linux)
-
+![w](https://github-profile-trophy-unserori.vercel.app/?username=mcxiafeng&theme=nord)
+![GitHub stats](https://github-stats-extended.vercel.app/api?username=mcxiafeng&show_icons=true&theme=dracula)
 ---
 
+## 🌱 Always Exploring
 
+技术一直在变化，我也希望自己始终保持好奇心。
 
-![github-stats-alpha.vercel.app/api?username=mcxiafeng](https://github-stats-alpha.vercel.app/api?username=mcxiafeng)![GitHub stats](https://github-stats-extended.vercel.app/api?username=mcxiafeng&show_icons=true&theme=dracula)
+比起单纯地学习某一种技术，我更喜欢理解它为什么存在、解决了什么问题，以及能否通过不同技术的组合创造出更好的东西。
 
-
+**Build things. Break things. Learn things.**
 
 
 
